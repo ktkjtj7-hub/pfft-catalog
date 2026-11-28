@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T10:28:00.949714+00:00",
+  "checkedAt": "2026-11-28T18:57:28.221100+00:00",
   "products": [
     {
       "id": "12059752",
@@ -624,7 +624,7 @@
       "title": "사카이 브이넥 반팔티",
       "brand": "Sacai",
       "price": 58500,
-      "status": "selling",
+      "status": "sold",
       "category": "상의",
       "sub_category": "반팔 티셔츠",
       "size": "1",
