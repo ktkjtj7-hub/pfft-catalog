@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T08:34:40.708950+00:00",
+  "checkedAt": "2026-11-30T22:35:07.320517+00:00",
   "products": [
     {
       "id": "12059752",
@@ -445,8 +445,8 @@
       "id": "12129948",
       "title": "헬리녹스 숄더백",
       "brand": "Helinox",
-      "price": 58500,
-      "status": "selling",
+      "price": 54000,
+      "status": "sold",
       "category": "가방",
       "sub_category": "숄더백",
       "size": "OS",
